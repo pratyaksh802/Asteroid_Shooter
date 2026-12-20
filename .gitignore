@@ -1,2 +1,7 @@
 game_state.jsonl
 game_events.jsonl
+
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
